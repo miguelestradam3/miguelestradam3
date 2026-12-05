@@ -50,9 +50,9 @@ Currently focused on improving my skills in **React**, modern frontend tooling, 
 |---------|-------------|------|-------|
 | **[Ghibli Explorer](https://github.com/miguelestradam3/Ghibli)** | Responsive Studio Ghibli film explorer with search, filters, sorting & pagination | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/Ghibli) · [Live Demo](https://miguelestradam3.github.io/Ghibli/) |
 | **[Yu-Gi-Oh! Client](https://github.com/miguelestradam3/Yu-Gi-Oh)** | Card search & deck builder using the YGOPRODeck API | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/Yu-Gi-Oh) · [Live Demo](https://miguelestradam3.github.io/Yu-Gi-Oh/) |
-| **[Password Generator](https://github.com/miguelestradam3/password)** | Customizable & responsive password generator | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/password) |
-| **[MET Collection Explorer](https://github.com/miguelestradam3/met_collection_explorer)** | Browser-based explorer for the Metropolitan Museum of Art collection | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/met_collection_explorer) |
-| **[PokéAPI Explorer](https://github.com/miguelestradam3/pokeapi_explorer)** | Responsive Pokémon browser powered by PokéAPI | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/pokeapi_explorer) |
+| **[Password Generator](https://github.com/miguelestradam3/password)** | Customizable & responsive password generator | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/password) · [Live Demo](https://miguelestradam3.github.io/password/)|
+| **[MET Collection Explorer](https://github.com/miguelestradam3/met_collection_explorer)** | Browser-based explorer for the Metropolitan Museum of Art collection | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/met_collection_explorer) · [Live Demo](https://miguelestradam3.github.io/met_collection_explorer/)|
+| **[PokéAPI Explorer](https://github.com/miguelestradam3/pokeapi_explorer)** | Responsive Pokémon browser powered by PokéAPI | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/pokeapi_explorer) · [Live Demo](https://miguelestradam3.github.io/pokeapi_explorer/)|
 
 ### Machine Learning & Data Science
 
