@@ -1,6 +1,6 @@
 ### Hi, I'm Miguel Estrada 👋
 
-**Web Developer & Data Enthusiast** based in Costa Rica.  
+**Web Developer & Data Enthusiast**.  
 I build clean frontend applications and machine learning projects — from API explorers to classical ML pipelines.
 
 Currently focused on improving my skills in **React**, modern frontend tooling, and applied machine learning.
