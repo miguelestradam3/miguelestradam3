@@ -53,6 +53,8 @@ Currently focused on improving my skills in **React**, modern frontend tooling, 
 | **[Password Generator](https://github.com/miguelestradam3/password)** | Customizable & responsive password generator | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/password) · [Live Demo](https://miguelestradam3.github.io/password/)|
 | **[MET Collection Explorer](https://github.com/miguelestradam3/met_collection_explorer)** | Browser-based explorer for the Metropolitan Museum of Art collection | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/met_collection_explorer) · [Live Demo](https://miguelestradam3.github.io/met_collection_explorer/)|
 | **[PokéAPI Explorer](https://github.com/miguelestradam3/pokeapi_explorer)** | Responsive Pokémon browser powered by PokéAPI | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/pokeapi_explorer) · [Live Demo](https://miguelestradam3.github.io/pokeapi_explorer/)|
+| **[Bible Explorer](https://github.com/miguelestradam3/bible)** | Responsive Bible API client with search, topics, favorites & multiple translations | HTML · CSS · JS | [Repo](https://github.com/miguelestradam3/bible) · [Live Demo](https://miguelestradam3.github.io/bible/) |
+| **[Yoga Pose Explorer](https://github.com/miguelestradam3/yoga_explorer)** | Searchable & filterable yoga pose library with favorites and routine builder | HTML · CSS · Bootstrap · JS | [Repo](https://github.com/miguelestradam3/yoga_explorer) · [Live Demo](https://miguelestradam3.github.io/yoga_explorer/) |
 
 ### Machine Learning & Data Science
 
