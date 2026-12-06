@@ -65,6 +65,10 @@ Currently focused on improving my skills in **React**, modern frontend tooling, 
 | **[Pneumonia Detection](https://github.com/miguelestradam3/pneumonia)** | Chest X-ray classification (Normal vs Pneumonia) using Transfer Learning | PyTorch · Transfer Learning | [Repo](https://github.com/miguelestradam3/pneumonia) |
 | **[Breast Cancer Classification](https://github.com/miguelestradam3/breast_cancer)** | Predicting benign/malignant tumors with classical ML | Python · scikit-learn · SMOTE | [Repo](https://github.com/miguelestradam3/breast_cancer) |
 | **[Real Estate Price Prediction](https://github.com/miguelestradam3/real_estate_price_prediction)** | ANN model to predict real estate prices | TensorFlow · Keras | [Repo](https://github.com/miguelestradam3/real_estate_price_prediction) |
+| **[Stress Levels](https://github.com/miguelestradam3/stress_levels)** | Machine learning project focused on stress level analysis or prediction | — | [Repo](https://github.com/miguelestradam3/stress_levels) |
+| **[Biodata Genders](https://github.com/miguelestradam3/biodata_genders)** | Data science project exploring biodata and gender | — | [Repo](https://github.com/miguelestradam3/biodata_genders) |
+| **[Lung Cancer Prediction](https://github.com/miguelestradam3/lung_cancer_prediction)** | Machine learning project for lung cancer prediction | — | [Repo](https://github.com/miguelestradam3/lung_cancer_prediction) |
+| **[Clustering](https://github.com/miguelestradam3/clustering)** | Unsupervised learning project using clustering methods | — | [Repo](https://github.com/miguelestradam3/clustering) |
 
 ---
 
